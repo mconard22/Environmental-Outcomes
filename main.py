@@ -413,7 +413,7 @@ def end_page(state: State) -> Page:
 
         outcome_summary(state),
 
-        "\nReflection:",
+        large_font("\nReflection:"),
 
         TextBox(
             "reflection",
